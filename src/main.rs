@@ -205,7 +205,7 @@ fn action_button(
     symbol: &'static str,
     disabled: bool,
     on_click: impl Fn(&ClickEvent, &mut Window, &mut App) + 'static,
-) -> Div {
+) -> impl IntoElement {
     div()
         .id(title)
         .w_full()
